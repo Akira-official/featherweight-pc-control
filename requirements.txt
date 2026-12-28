@@ -1,0 +1,3 @@
+numpy>=2.0
+mss; sys_platform != "win32"
+python-xlib; sys_platform != "win32"
